@@ -1,0 +1,7 @@
+# Проверенный набор занятия 1 «Что такое LLM» (Python 3.13, Windows).
+# Установка: .venv\Scripts\python.exe -m pip install -r requirements.txt
+# torch — сборка CPU: как и в Colab, код занятия модель «в процессе» на видеокарте не гоняет.
+torch==2.15.0
+transformers==5.27.1
+requests==2.34.2
+notebook==7.7.0
